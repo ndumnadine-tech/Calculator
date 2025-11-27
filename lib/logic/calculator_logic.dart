@@ -4,14 +4,14 @@ class CalculatorLogic {
     switch (operation) {
       case "+":
         return (num1 + num2).toString();
-      case "-":
+      case "-": //This is for subtration
         return (num1 - num2).toString();
       case "×":
         return (num1 * num2).toString();
       case "÷":
         return num2 != 0 ? (num1 / num2).toString() : "Error: Division by zero";
       default:
-        return "Error: Invalid operation";
+        return "Error: Invalid operation"; //JUST TO PUSH
     }
-  }
+  } //g
 }
